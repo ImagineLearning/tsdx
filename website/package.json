@@ -33,5 +33,26 @@
     "preval.macro": "^5.0.0",
     "tailwindcss": "^1.4.6",
     "title": "^3.4.2"
+  },
+  "resolutions": {
+    "**/resolve-url-loader/postcss": "7.0.39",
+    "**/@fullhuman/postcss-purgecss/postcss": "7.0.39",
+    "**/purgecss/postcss": "7.0.39",
+    "**/next/postcss": "7.0.39",
+    "**/next/@babel/core": "7.29.6",
+    "**/@mdx-js/mdx/@babel/core": "7.29.6",
+    "**/remark-mdx/@babel/core": "7.29.6",
+    "**/next/browserslist": "4.28.7",
+    "**/adjust-sourcemap-loader/loader-utils": "1.4.2",
+    "**/resolve-url-loader/loader-utils": "1.4.2",
+    "**/styled-jsx/loader-utils": "1.4.2",
+    "**/@mdx-js/loader/loader-utils": "2.0.4",
+    "**/next/loader-utils": "2.0.4",
+    "**/cross-fetch/node-fetch": "2.6.7",
+    "**/adjust-sourcemap-loader/object-path": "0.11.8",
+    "**/core-js-compat/semver": "7.5.2",
+    "**/@next/react-dev-overlay/shell-quote": "1.11.0",
+    "**/@ampproject/toolbox-optimizer/terser": "4.8.2",
+    "**/remark-parse/trim": "0.0.3"
   }
 }
