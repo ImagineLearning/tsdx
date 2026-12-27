@@ -137,5 +137,20 @@
     "semi": true,
     "singleQuote": true,
     "trailingComma": "es5"
+  },
+  "resolutions": {
+    "@babel/plugin-transform-modules-systemjs": "7.29.4",
+    "ajv": "6.14.0",
+    "browserslist": "4.28.7",
+    "cross-spawn": "7.1.1",
+    "flatted": "3.4.2",
+    "http-cache-semantics": "4.3.0",
+    "lodash": "4.18.1",
+    "micromatch": "4.0.8",
+    "nanoid": "3.3.18",
+    "postcss": "8.5.23",
+    "postcss-selector-parser": "6.1.6",
+    "terser": "5.51.3",
+    "yaml": "1.10.3"
   }
 }
